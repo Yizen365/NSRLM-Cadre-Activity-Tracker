@@ -1,0 +1,13 @@
+node_modules/ 
+.next/ 
+.expo/ 
+/apps/mobile/android/ 
+.venv/ 
+__pycache__/ 
+.env 
+.env.* 
+!.env.example
+
+docs/
+
+.vscode
